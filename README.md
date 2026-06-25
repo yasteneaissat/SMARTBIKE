@@ -96,6 +96,16 @@ http://localhost/smartbike/
 
 ---
 
+## 🔧 Modifications ajoutées
+
+- Ajout d'une gestion de disponibilité des vélos : colonne `disponible` dans la table `velos`.
+- Ajout d'une date de réapprovisionnement : colonne `restock_date` dans la table `velos`.
+- Sur `velos.php` : bouton `Commander` actif seulement si le vélo est disponible, sinon bouton grisé + alerte JavaScript.
+- Sur `velo.php` : affichage de la disponibilité et, si le vélo est indisponible, du texte `restock à partir du JJ/MM/AAAA`.
+- Sur `commander.php` : vérification serveur de la disponibilité avant d'enregistrer une commande.
+
+---
+
 ## ❓ Problèmes courants
 
 **Erreur de connexion DB** → Vérifiez que WAMP est bien démarré (icône verte) et que la base `smartbike` a été créée.
